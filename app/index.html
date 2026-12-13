@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sunburn State — Season VI: The Getaway Collection</title>
+    <meta name="description" content="Sunburn State Supply Co. Seven pieces. Six suspects. One clean exit. A heist-season wardrobe from Port Mirage, the city where the sun sets pink and nobody saw anything." />
+    <meta name="theme-color" content="#180c24" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Open Graph: replace with absolute URLs once there is a domain -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sunburn State Supply Co." />
+    <meta property="og:title" content="Sunburn State — The Getaway Collection" />
+    <meta property="og:description" content="Seven pieces. Six suspects. One clean exit. Dress for the getaway." />
+    <meta property="og:image" content="/img/hero-bg.webp" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:alt" content="Red convertible on a pink-sunset causeway into Port Mirage" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Yellowtail&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/img/hero-bg.webp" fetchpriority="high" />
+    <script>
+      /* Stage scaling before first paint (same rule as the approved mockup):
+         >= 900px wide: the 960x600 design grid of the video scaled to the viewport.
+         < 900px: flow layout on a ~300px design grid. React keeps it in sync afterwards. */
+      (function () {
+        var d = document.documentElement; d.classList.add('js');
+        var vw = d.clientWidth || innerWidth, vh = innerHeight, stg = vw >= 900 && vh >= 460;
+        var s = stg ? Math.min(vw / 960, vh / 600) : Math.min(1.4, Math.max(1.2, vw / 300));
+        d.classList.toggle('stg', stg); d.classList.toggle('flow', !stg); d.classList.toggle('burger', vw < 820); d.classList.toggle('nar', vw <= 720);
+        d.style.setProperty('--s', s); d.style.setProperty('--W', vw / s + 'px'); d.style.setProperty('--H', vh / s + 'px');
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>Sunburn State Supply Co. — Season VI, The Getaway Collection. Turn on JavaScript to hit the rack.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

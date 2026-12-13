@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "./styles/sunburn.css";
+
+/* Tailwind v4 tokens (also usable as utilities: bg-sb-pink, font-display...) */
+@theme {
+  --color-sb-pink: #ff3c8e;
+  --color-sb-amber: #f5b84a;
+  --color-sb-green: #86e0a0;
+  --color-sb-cream: #ffeee9;
+  --color-sb-paper: #fdeedb;
+  --color-sb-ink: #14041e;
+  --color-sb-night: #180c24;
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-script: 'Yellowtail', 'Brush Script MT', cursive;
+  --font-mono: 'Space Mono', ui-monospace, Menlo, monospace;
+  --font-body: 'Hanken Grotesk', system-ui, sans-serif;
+  --ease-sb: cubic-bezier(.2, .8, .2, 1);
+}
+
