@@ -1,7 +1,7 @@
 import { useState, type CSSProperties, type ImgHTMLAttributes } from 'react'
 import type { GarmentKind } from '../data/items'
 
-export const IMG = '/img/'
+export const IMG = import.meta.env.BASE_URL + 'img/'
 
 /* ---------- drawn fallbacks: elegant silhouettes while a webp is missing ---------- */
 export function shade(hex: string, f: number) {
